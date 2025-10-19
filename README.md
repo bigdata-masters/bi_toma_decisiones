@@ -36,13 +36,13 @@ Crear espacios de trabajos para que diferentes usuarios puedan explotar los dato
 </p>
 <p align=center><em>Imagen 3. Ejecutar la instancia</em></p>
 
-- 5. Abrir http://localhost:9047 en el navegador, crear una cuenta y asignar una contraseña.
+5. Abrir http://localhost:9047 en el navegador, crear una cuenta y asignar una contraseña.
 
 <p align="center">
-  <img scr="./assets/localhost.png alt="localhost">
+  <img src="./assets/localhost.png" alt="localhost" />
 </p>
 <p align="center">
-  <img scr="./assets/localhost_1.png" alt="localhost_home">
+  <img src="./assets/localhost_1.png" alt="localhost" />
 </p>
 <p align=center><em>Imagen 4: Abrir el localhost, crear cuenta e iniciar sesion</em></p>
 
@@ -52,10 +52,10 @@ Crear espacios de trabajos para que diferentes usuarios puedan explotar los dato
 3. Verificar que los datos se carguen correctamente y realizar los ajustes necesarios.
 
 <p align="center">
-  <img scr="./assets/datasets.png" alt="datasets">
+  <img src="./assets/datasets.png" alt="datasets" />
 </p>
 <p align="center">
-  <img scr="./assets/datasets_1.png" alt="datasets">
+  <img src="./assets/datasets.png" alt="localhost" />
 </p>
 <p align=center><em>Imagen 5: Verificar que los datos se carguen correctamente</em></p>
 
@@ -63,7 +63,7 @@ Crear espacios de trabajos para que diferentes usuarios puedan explotar los dato
 1. Crear una página descriptiva para cada dataset subido, incluyendo la información que contiene y una lista de los campos.
 
 <p align="center">
-  <img scr="./assets/wiki.png" alt="datasets">
+  <img src="./assets/wiki.png" alt="wiki" />
 </p>
 <p align=center><em>Imagen 6: Crear de Wiki Content.</em></p>
 
