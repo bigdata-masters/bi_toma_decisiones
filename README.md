@@ -1,3 +1,12 @@
+<p align="right">
+  <a href="./README.md">
+    <img alt="Español" src="https://img.shields.io/badge/ES-Español-blue">
+  </a>
+  <a href="./README.en.md">
+    <img alt="English" src="https://img.shields.io/badge/EN-English-lightgrey">
+  </a>
+</p>
+
 # Business Intelligence y Toma de Decisiones - Almacenes y Catálogo de Datos
 
 ## Objetivos
@@ -55,7 +64,7 @@ Crear espacios de trabajos para que diferentes usuarios puedan explotar los dato
   <img src="./assets/datasets.png" alt="datasets" />
 </p>
 <p align="center">
-  <img src="./assets/datasets.png" alt="localhost" />
+  <img src="./assets/datasets_1.png" alt="localhost" />
 </p>
 <p align=center><em>Imagen 5: Verificar que los datos se carguen correctamente</em></p>
 
@@ -113,4 +122,4 @@ Desde el repositorio de datos de ejemplo de Dremio, crea un espacio de trabajo c
 </p>
 <p align=center><em>Imagen 8: Dremio sources y datasets</em></p>
 
-⚙️ [@CamarenaAI](https://github.com/CamarenaAI)
+⚙️ [Alonso Ismael Camarena](https://www.linkedin.com/in/camarenaai/)
