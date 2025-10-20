@@ -107,6 +107,10 @@ Cada espacio debe tener una Wiki Content que explique su finalidad:
 Desde el repositorio de datos de ejemplo de Dremio, crea un espacio de trabajo con dichos datos, en concreto con el fichero employees.parquet.
 - Crea una Wiki Content para este nuevo repositorio.
 - Crea una consulta con el nombre Empleados y guárdala en un espacio de trabajo llamado “Analista General”.
-- Investiga qué son los ficheros parquet e indica una diferencia (la más mencionada) con respecto a los ficheros JSON.
+
+<p align="center">
+  <img src="./assets/dremio_source.png" alt="dremio_source" />
+</p>
+<p align=center><em>Imagen 8: Dremio sources y datasets</em></p>
 
 ⚙️ [@CamarenaAI](https://github.com/CamarenaAI)
